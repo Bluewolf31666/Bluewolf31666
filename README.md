@@ -1,14 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=Waving&color=auto&height=300&section=header&text=welcome&fontSize=70" />
-📋 Once I've Used
-<a href="https://pytorch.org/" target="_blank"><img src="https://img.shields.io/badge/PyTorch-000000?style=flat&logo=PyTorch&logoColor=#EE4C2C"/></a>
-<a href="https://python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-000000?style=flat&logo=Python&logoColor=#3776AB"/></a>
-<a href="https://tensorflow.org/" target="_blank"><img src="https://img.shields.io/badge/TensorFlow-000000?style=flat&logo=TensorFlow&logoColor=#FF6F00"/></a>
-<a href="https://tensorflow.org/" target="_blank"><img src="https://img.shields.io/badge/Perl-000000?style=flat&logo=Perl&logoColor=#39457E"/></a>
-<a href="https://aws.amazon.com/ko/" target="_blank"><img src="https://img.shields.io/badge/awslambda-000000?style=flat&logo=awslambda&logoColor=#232F3E"/></a>
+### Hi, I'm Hyeon Ho Choi (Bluwolf) 👋
 
-📝 git log
+Independent Researcher in **Plant Genomics & Gene Annotation** (South Korea).  I focus on identifying and verifying structural annotation errors in plant genomes using reproducible computational pipelines.
 
+---
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bluewolf31666&show_icons=true&theme=default)
+#### 🔬 Research Focus
+- **Plant Genome Annotation QC**: Gene-level verification of transcription factor families (Solanaceae & *Arabidopsis*)
+- **Exon–Intron Structure**: Micro-exon and conserved domain boundary validation
+- **Reproducible Pipelines**: Python, Bash, and comparative genomics workflows
+
+---
+
+#### 📂 Highlighted Repository
+- [**ap2-annotation-check**](https://github.com/Bluewolf31666/ap2-annotation-check) — Genome-based verification of AP2/ERF gene annotations in six Solanaceae genomes
+
+---
+
+#### 📄 Publications
+- **2023** · *BMC Plant Biology* (Co-author) — [DOI: 10.1186/s12870-022-04017-6](https://doi.org/10.1186/s12870-022-04017-6)
+
+---
+
+#### 🔗 Links
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4248--4587-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4248-4587)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=02Wt0mwAAAAJ)
+
 
 
