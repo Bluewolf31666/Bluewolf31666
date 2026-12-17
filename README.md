@@ -25,5 +25,3 @@ Independent Researcher in **Plant Genomics & Gene Annotation** (South Korea).  I
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4248--4587-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4248-4587)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=02Wt0mwAAAAJ)
 
-
-
