@@ -21,6 +21,7 @@ I focus on identifying and verifying structural annotation errors—especially m
 #### 📝 Preprints (2026)
 - **2026** · *Research Square* (Sole & Corresponding Author) — *Annotation errors masquerade as domain defects: gene-level verification of AP2/ERF classification in six Solanaceae genomes* — [DOI: 10.21203/rs.3.rs-12112418/v1](https://doi.org/10.21203/rs.3.rs-12112418/v1)
 - **2026** · *Research Square* (Sole & Corresponding Author) — *MEXverify: genome-level detection of missing microexons in plant transcription factor annotations* — [DOI: 10.21203/rs.3.rs-12212612/v1](https://doi.org/10.21203/rs.3.rs-12212612/v1)
+- **2026** · *Research Square* (Sole & Corresponding Author) — *Short exons skipped by gene models in plants and animals: frequent annotation errors and wide variation among species* — [DOI: 10.21203/rs.3.rs-12240112/v1](https://doi.org/10.21203/rs.3.rs-12240112/v1)
 
 ---
 
