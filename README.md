@@ -1,4 +1,4 @@
-### Hi, I'm Hyeon Ho Choi (Bluwolf) 👋
+### Hi, I'm Hyeon Ho Choi (Bluewolf) 👋
 
 Independent Researcher in **Genomics & Gene Annotation** (South Korea).  
 I focus on identifying and verifying structural annotation errors—especially missing microexons and conserved domain boundaries—across plant and animal genomes using reproducible computational pipelines.
@@ -8,13 +8,15 @@ I focus on identifying and verifying structural annotation errors—especially m
 #### 🔬 Research Focus
 - **Genome Annotation QC**: Gene-level verification of transcription factor families and coding exon structures across plants and animals
 - **Exon–Intron Structure**: Short exon / microexon and conserved domain boundary validation with RNA-seq junction evidence
+- **Alternative Splicing & Constraint**: Mutually exclusive exon (MXE) usage in human genes and its evolutionary constraint (phyloP, dN/dS, population missense variation)
 - **Reproducible Pipelines**: Python, Bash, and comparative genomics workflows
 
 ---
 
 #### 📂 Featured Repositories
-- [**MEXverify**](https://github.com/Bluewolf31666/MEXverify) (`v2.0.0`, [Zenodo DOI: 10.5281/zenodo.25619144](https://doi.org/10.5281/zenodo.25619144)) — Genome-level detection and verification of missing microexons and short coding exons in gene annotations (AGPL-3.0)
-- [**ap2-annotation-check**](https://github.com/Bluewolf31666/ap2-annotation-check) (`v1.0.0`, [Zenodo DOI: 10.5281/zenodo.25186565](https://doi.org/10.5281/zenodo.25186565)) — Genome-based verification of AP2/ERF gene annotations in six Solanaceae genomes
+- [**MEXverify**](https://github.com/Bluewolf31666/MEXverify) (`v2.0.0`, [Zenodo DOI: 10.5281/zenodo.25619144](https://doi.org/10.5281/zenodo.25619144), [PyPI](https://pypi.org/project/mexverify/), [Website](https://bluewolf31666.github.io/MEXverify/)) — Genome-level detection and verification of missing microexons and short coding exons in gene annotations (AGPL-3.0)
+- [**ap2-annotation-check**](https://github.com/Bluewolf31666/ap2-annotation-check) (`v1.0.0`, [Zenodo DOI: 10.5281/zenodo.25186565](https://doi.org/10.5281/zenodo.25186565), [Website](https://bluewolf31666.github.io/ap2-annotation-check/)) — Genome-based verification of AP2/ERF gene annotations in six Solanaceae genomes
+- [**mutually-exclusive-exon-constraint**](https://github.com/Bluewolf31666/mutually-exclusive-exon-constraint) (`v1.0.0`, [Zenodo DOI: 10.5281/zenodo.25781229](https://doi.org/10.5281/zenodo.25781229), [Website](https://bluewolf31666.github.io/mutually-exclusive-exon-constraint/)) — Data and code: use and constraint of mutually exclusive exons in human genes (CC BY 4.0 / CC BY-NC 4.0 / MIT)
 
 ---
 
@@ -27,6 +29,11 @@ I focus on identifying and verifying structural annotation errors—especially m
 
 #### 📄 Publications
 - **2023** · *BMC Plant Biology* (Co-author) — *Comparative and expression analyses of AP2/ERF genes reveal copy number expansion and potential functions of ERF genes in Solanaceae* — [DOI: 10.1186/s12870-022-04017-6](https://doi.org/10.1186/s12870-022-04017-6)
+
+---
+
+#### 🏛️ Patents
+- **2026** · Korean Patent Application No. **10-2026-0278640** (filed 29 December 2026; pending, sole applicant & inventor) — Computational method for detecting and verifying short-exon annotation errors
 
 ---
 
